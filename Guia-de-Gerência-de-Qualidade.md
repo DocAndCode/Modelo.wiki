@@ -1,5 +1,3 @@
-Análise de Custo Benefício – analisa se vale ou não a pena fazer determinados testes.
-
 **Como será levantado as características de qualidade do projeto?**
 
 Utilizando as ferramentas de Análise de Custo Benefício, Benchmarking e o Diagrama de causa-efeito.
