@@ -1,4 +1,4 @@
-#Características de qualidade do projeto
+# Características de qualidade do projeto
  
 As características de qualidade do projeto serão levantadas utilizando as ferramentas de Análise de Custo Benefício, Benchmarking e o Diagrama de causa-efeito.
 
@@ -17,7 +17,7 @@ O Diagrama de causa-efeito é construído da seguinte maneira:
 
 As características de qualidade do projeto serão mantidas em um repositório onde todos os integrantes do projeto devem ter acesso.
 
-#Características de qualidade do produto
+# Características de qualidade do produto
 
 As características de qualidade do produto serão levantadas através da ferramenta de Projeto de experimentos.
 
@@ -25,10 +25,10 @@ Projeto de experimentos é um método estatístico que ajuda a identificar quais
 
 As características de qualidade do produto também serão mantidas em um repositório onde todos os integrantes do projeto devem ter acesso.
 
-#Requisitos de qualidade entre documentação e código
+# Requisitos de qualidade entre documentação e código
 
 Conformidade entre a documentação e o código.
 
-#Gestão estratégica
+# Gestão estratégica
 
 Realizar a Garantia, Auditorias e Controle da Qualidade.
